@@ -9,7 +9,6 @@ REPORT zverif_notas.
 *&---------------------------------------------------------------------*
 *& Título     : Verificação de Notas SAP e da sua cadeia de pré-requisitos
 *& Transação  : ZT_VERIF_NOTAS
-*& Autor      : João Victor Ferrareis Ribeiro
 *& Data       : 21.09.2026
 *&---------------------------------------------------------------------*
 *& Objetivo:
